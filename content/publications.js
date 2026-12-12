@@ -379,5 +379,25 @@ window.SITE_DATA.publications = [
     "url": "",
     "highlight": "",
     "note": ""
+  },
+  {
+    "year": 2026,
+    "title": "Inverse design of static acoustic fields for particle routing in multiple-scattering environments",
+    "authors": "Guoxing Hou; Zhenyu You; Ruoyu Zhong; Yangyang Chen; Gengkai Hu; Xianchen Xu(Corresponding author)",
+    "journal": "Journal of Sound and Vibration",
+    "doi": "https://doi.org/10.1016/j.jsv.2026.120279",
+    "url": "",
+    "highlight": "",
+    "note": "Steering microparticles along predefined trajectories in dense scattering environments using acoustic waves remains challenging because multiple scattering can substantially modify the acoustic field and the resulting radiation-force landscape. While active phased arrays can navigate particles in complex media, they rely on continuous phase refreshing, imposing significant system complexity and computational overhead. To overcome this limitation, we propose an inverse-design framework in which the incident phases are optimized using a forward model that explicitly incorporates multiple scattering from a prescribed scattering environment. By integrating a semi-analytical multiple-scattering model with local tangential-normal force decomposition, we utilize the covariance matrix adaptation evolution strategy (CMA-ES) to synthesize continuous Gor’kov potential valleys that provide tangential driving and transverse confinement along prescribed trajectories. Once optimized, the phase configuration remains fixed during particle transport, eliminating the need for real-time phase updating. Comparative analyses show that neglecting scattering during optimization can lead to routing failure when the resulting phase configuration is applied to the scattering environment, whereas incorporating multiple scattering during optimization enables successful routing along the prescribed trajectory. Furthermore, we investigate the geometric robustness of the optimized field under local and global perturbations of the scatterer configuration. The framework further demonstrates adaptability by re-synthesizing Gor’kov potential valleys under substantially modified configurations. Ultimately, this work provides an inverse-design strategy for programmable acoustofluidic particle routing in complex scattering environments."
+  },
+  {
+    "year": 2026,
+    "title": "Structurally realizable polar elastic cloaks enabled by rod-like torsional connectors",
+    "authors": "Jiawei Zhou; Zhenyu You; Yangyang Chen; Gengkai Hu; Xianchen Xu; Guoliang Huang",
+    "journal": "SCIENCE CHINA Technological Sciences",
+    "doi": "https://doi.org/10.1360/s11431-026-3594-3",
+    "url": "https://www.sciengine.com/SCTS/doi/10.1360/s11431-026-3594-3",
+    "highlight": "",
+    "note": "Transformation elastic cloaks require polar media with asymmetric stress responses, whereas existing discrete polar lattices usually rely on ideal rotational constraints that are difficult to manufacture. This work proposes a rod-like torsional spring as a physical mechanism for realizing the restoring torque required in cloaking polar lattices. An equivalent unit-cell model is developed by introducing torsional stiffness and horizontal coupling stiffness into a spring-mass lattice. By minimizing the cell energy with respect to the local rotation, an effective asymmetric constitutive matrix is derived and matched to the target tensor of a circular elastic cloak. A rod-like torsional connector is further designed to physically realize the restoring torque, linking the ideal polar lattice to a realizable structure. Numerical simulations show that the resulting polar lattice preserves the essential cloaking mechanism. A wheel-hub shielding example further demonstrates reduced stress concentration and energy localization near the shaft. This study provides a numerically validated structural design route from ideal polar lattices to geometrically resolved torsion-based metamaterial structures."
   }
 ];
