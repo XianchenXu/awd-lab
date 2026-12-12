@@ -8,7 +8,7 @@ window.SITE_DATA.publications = [
     "doi": "https://doi.org/10.1126/sciadv.ady1136",
     "url": "",
     "highlight": "",
-    "note": "Mechanomodulation, the process of altering cellular behavior through applied mechanical forces, plays a critical role in physiological processes and has substantial implications for cancer therapy, immunology, and drug development. However, precise and efficient stimulation of nonadherent cells remains a major challenge, limiting the investigation of mechanotransduction pathways and the development of targeted therapeutics. Here, we developed an acoustofluidic platform named Suspension-cell Targeted Response to Excitation via Acoustofluidic Mechanomodulation (STREAM) to enable precise, high-throughput stimulation of suspension cells. STREAM accomplishes this using 101.14-megahertz high-frequency surface acoustic waves to deliver controlled mechanical stimulation at a throughput of 500,000 cells per minute. STREAM modulates intracellular calcium ion (Ca2+) signaling by activating mechanosensitive ion channels, triggering mitochondrial membrane disruption and tunable K562 leukemia cell apoptosis rates from 5.15 to 47.1%. STREAM provides a scalable, precise tool for studying mechanotransduction in suspension cells, with broad applications in cancer research, immunotherapy, and high-throughput drug screening."
+    "note": ""
   },
   {
     "year": 2025,
@@ -388,7 +388,7 @@ window.SITE_DATA.publications = [
     "doi": "https://doi.org/10.1016/j.jsv.2026.120279",
     "url": "",
     "highlight": "",
-    "note": "Steering microparticles along predefined trajectories in dense scattering environments using acoustic waves remains challenging because multiple scattering can substantially modify the acoustic field and the resulting radiation-force landscape. While active phased arrays can navigate particles in complex media, they rely on continuous phase refreshing, imposing significant system complexity and computational overhead. To overcome this limitation, we propose an inverse-design framework in which the incident phases are optimized using a forward model that explicitly incorporates multiple scattering from a prescribed scattering environment. By integrating a semi-analytical multiple-scattering model with local tangential-normal force decomposition, we utilize the covariance matrix adaptation evolution strategy (CMA-ES) to synthesize continuous Gor’kov potential valleys that provide tangential driving and transverse confinement along prescribed trajectories. Once optimized, the phase configuration remains fixed during particle transport, eliminating the need for real-time phase updating. Comparative analyses show that neglecting scattering during optimization can lead to routing failure when the resulting phase configuration is applied to the scattering environment, whereas incorporating multiple scattering during optimization enables successful routing along the prescribed trajectory. Furthermore, we investigate the geometric robustness of the optimized field under local and global perturbations of the scatterer configuration. The framework further demonstrates adaptability by re-synthesizing Gor’kov potential valleys under substantially modified configurations. Ultimately, this work provides an inverse-design strategy for programmable acoustofluidic particle routing in complex scattering environments."
+    "note": ""
   },
   {
     "year": 2026,
@@ -398,6 +398,6 @@ window.SITE_DATA.publications = [
     "doi": "https://doi.org/10.1360/s11431-026-3594-3",
     "url": "https://www.sciengine.com/SCTS/doi/10.1360/s11431-026-3594-3",
     "highlight": "",
-    "note": "Transformation elastic cloaks require polar media with asymmetric stress responses, whereas existing discrete polar lattices usually rely on ideal rotational constraints that are difficult to manufacture. This work proposes a rod-like torsional spring as a physical mechanism for realizing the restoring torque required in cloaking polar lattices. An equivalent unit-cell model is developed by introducing torsional stiffness and horizontal coupling stiffness into a spring-mass lattice. By minimizing the cell energy with respect to the local rotation, an effective asymmetric constitutive matrix is derived and matched to the target tensor of a circular elastic cloak. A rod-like torsional connector is further designed to physically realize the restoring torque, linking the ideal polar lattice to a realizable structure. Numerical simulations show that the resulting polar lattice preserves the essential cloaking mechanism. A wheel-hub shielding example further demonstrates reduced stress concentration and energy localization near the shaft. This study provides a numerically validated structural design route from ideal polar lattices to geometrically resolved torsion-based metamaterial structures."
+    "note": ""
   }
 ];
