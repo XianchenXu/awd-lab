@@ -1,4 +1,4 @@
-/* AWD Lab publications */
+/* AWD Lab publications · 可视化编辑器导出 */
 window.SITE_DATA.publications = [
   {
     "year": 2026,
@@ -8,7 +8,7 @@ window.SITE_DATA.publications = [
     "doi": "https://doi.org/10.1126/sciadv.ady1136",
     "url": "",
     "highlight": "",
-    "note": ""
+    "note": "Mechanomodulation, the process of altering cellular behavior through applied mechanical forces, plays a critical role in physiological processes and has substantial implications for cancer therapy, immunology, and drug development. However, precise and efficient stimulation of nonadherent cells remains a major challenge, limiting the investigation of mechanotransduction pathways and the development of targeted therapeutics. Here, we developed an acoustofluidic platform named Suspension-cell Targeted Response to Excitation via Acoustofluidic Mechanomodulation (STREAM) to enable precise, high-throughput stimulation of suspension cells. STREAM accomplishes this using 101.14-megahertz high-frequency surface acoustic waves to deliver controlled mechanical stimulation at a throughput of 500,000 cells per minute. STREAM modulates intracellular calcium ion (Ca2+) signaling by activating mechanosensitive ion channels, triggering mitochondrial membrane disruption and tunable K562 leukemia cell apoptosis rates from 5.15 to 47.1%. STREAM provides a scalable, precise tool for studying mechanotransduction in suspension cells, with broad applications in cancer research, immunotherapy, and high-throughput drug screening."
   },
   {
     "year": 2025,
