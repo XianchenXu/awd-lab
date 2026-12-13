@@ -399,5 +399,95 @@ window.SITE_DATA.publications = [
     "url": "https://www.sciengine.com/SCTS/doi/10.1360/s11431-026-3594-3",
     "highlight": "",
     "note": ""
+  },
+  {
+    "year": 2026,
+    "title": "Acoustofluidic cryo-EM enables in situ particle manipulation for uniform, high-quality cryo-EM specimens",
+    "authors": "Kaichun Yang; Wyatt Peele; Pengzhan Liu; Jianping Xia; Venkata Dandey; Ruoyu Zhong; Ke Jin; Kedar Sharma; Abigail J. Watson; Shujie Yang; Ying Chen; Aryan Agahtehrani; Shu Nakajima Lan; Peiran Zhang; Zhenhua Tian; Mingyuan Liu; Elizabeth Viverette; Xianchen Xu; Qian Wu; Mario J. Borgnia; Luke P. Lee; Tony Jun Huang",
+    "journal": "Science Advances",
+    "doi": "https://doi.org/10.1126/sciadv.aeh5900",
+    "url": "",
+    "highlight": "",
+    "note": ""
+  },
+  {
+    "year": 2026,
+    "title": "Space-time acoustofluidic tweezers for dynamic and selective manipulation of microparticles",
+    "authors": "Qian Wu; Zhiteng Ma; Kaichun Yang; Haojun Xu; John D. H. Mai; Ty Naquin; Mingyuan Liu; Ying Chen; Joseph Rufo; Jingtong Ma; Xianchen Xu; Yun Ling; Earl Dowell; Tony Jun Huang",
+    "journal": "Science Advances",
+    "doi": "https://doi.org/10.1126/sciadv.aee2983",
+    "url": "",
+    "highlight": "",
+    "note": ""
+  },
+  {
+    "year": 2026,
+    "title": "Machine learning–driven design of engineered cilia enables hybrid operations in acoustic microrobots",
+    "authors": "Yun Ling; Yujing Lu; Joseph Rich; Mingyuan Liu; Xianchen Xu; Ty Naquin; Ying Chen; Shanglin Li; Ruoyu Zhong; Kaichun Yang; Shuaiguo Zhao; Qian Wu; Ke Jin; Tony Jun Huang",
+    "journal": "Nature Communications",
+    "doi": "https://doi.org/10.1038/s41467-026-70048-4",
+    "url": "",
+    "highlight": "",
+    "note": ""
+  },
+  {
+    "year": 2026,
+    "title": "Acoustofluidic Particle Routing via Structural Acoustic Holography",
+    "authors": "Guoxin Hou; Zhenyu You; Ruoyu Zhong; Yangyang Chen; Gengkai Hu; Xianchen Xu",
+    "journal": "SSRN",
+    "doi": "https://doi.org/10.2139/ssrn.7068337",
+    "url": "",
+    "highlight": "Preprint",
+    "note": ""
+  },
+  {
+    "year": 2025,
+    "title": "Enhancing cancer therapy via acoustics: chemotherapy-enhanced tunable acoustofluidic permeabilization (ChemoTAP)",
+    "authors": "Ruoyu Zhong; Ke Li; Kaichun Yang; Qian Wu; John D. H. Mai; Joseph Rich; Ying Chen; Xianchen Xu; Jianping Xia; Neil Upreti; Ke Jin; Shujie Yang; Mingyuan Liu; Tony Jun Huang",
+    "journal": "Lab on a Chip",
+    "doi": "https://doi.org/10.1039/d5lc00419e",
+    "url": "",
+    "highlight": "",
+    "note": ""
+  },
+  {
+    "year": 2025,
+    "title": "Lattice-based metamaterials and methods of use",
+    "authors": "Guoliang Huang; Hussein Nassar; Yangyang Chen; Xianchen Xu",
+    "journal": "U.S. Patent 12,359,702 (US12359702B2)",
+    "doi": "",
+    "url": "https://patents.google.com/patent/US12359702B2/en",
+    "highlight": "Granted patent",
+    "note": ""
+  },
+  {
+    "year": 2025,
+    "title": "Lattice-based metamaterials and methods of use",
+    "authors": "Guoliang Huang; Hussein Nassar; Yangyang Chen; Xianchen Xu",
+    "journal": "U.S. Patent Application 18/928,898 (US20250052294A1)",
+    "doi": "",
+    "url": "https://patents.google.com/patent/US20250052294A1/en",
+    "highlight": "Patent application",
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "title": "Engineering nonreciprocal wave dispersion in a nonlocal micropolar metabeam",
+    "authors": "Qian Wu; P Shivashankar; Xianchen Xu; Yangyang Chen; Guoliang Huang",
+    "journal": "Journal of Composite Materials",
+    "doi": "https://doi.org/10.1177/00219983221140562",
+    "url": "",
+    "highlight": "",
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "title": "Dissipative nonlinear elastic metamaterials for broadband wave attenuation",
+    "authors": "Xianchen Xu; Miles Barnhart; Guoliang Huang",
+    "journal": "Health Monitoring of Structural and Biological Systems XII (Proceedings of SPIE)",
+    "doi": "https://doi.org/10.1117/12.2297269",
+    "url": "",
+    "highlight": "Conference presentation",
+    "note": ""
   }
 ];
