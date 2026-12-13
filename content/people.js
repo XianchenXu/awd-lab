@@ -47,7 +47,7 @@ window.SITE_DATA.people = [
     },
     "group": "phd",
     "photo": "",
-    "email": "",
+    "email": "lei_zh@bit.edu.cn",
     "website": "",
     "note": {
       "en": "",
